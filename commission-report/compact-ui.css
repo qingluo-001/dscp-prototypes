@@ -1,0 +1,32 @@
+/* DSCP desktop compact page standard, confirmed 2026-11-24. */
+:root{--ops-control-height:28px;--ops-field-gap:14px;--ops-row-gap:7px}
+.business .filters,.main>.filters{gap:var(--ops-row-gap) var(--ops-field-gap);padding:8px 10px 10px;margin:0 0 0;box-shadow:none;border-radius:0}
+.business .field,.main .field{gap:8px}
+.business .toolbar,.main>.toolbar{gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.business .el-input__inner,.main .el-input__inner,.el-dialog .el-input__inner{height:var(--ops-control-height);line-height:26px;font-size:12px}
+.business .el-input__icon,.main .el-input__icon,.el-dialog .el-input__icon{line-height:28px}
+.business .el-range-editor.el-input__inner,.main .el-range-editor.el-input__inner{height:28px;padding-top:2px;padding-bottom:2px}
+.business .el-date-editor .el-range__icon,.main .el-date-editor .el-range__icon,.business .el-date-editor .el-range__close-icon,.main .el-date-editor .el-range__close-icon{line-height:22px}
+.business .el-date-editor .el-range-separator,.main .el-date-editor .el-range-separator{line-height:22px;font-size:12px}
+.business .el-select__tags .el-tag,.main .el-select__tags .el-tag{height:20px;line-height:18px;margin-top:1px;margin-bottom:1px}
+.business .el-button:not(.el-button--text),.main .el-button:not(.el-button--text),.el-dialog .el-button:not(.el-button--text){height:28px;min-height:28px;padding:6px 12px;font-size:12px;line-height:14px}
+.search-fold{height:18px;position:relative;flex-shrink:0;margin:0 0 9px;border-top:1px solid #d9ecff;text-align:center}
+.search-fold .el-button{position:relative;top:-1px;height:18px!important;min-height:18px!important;line-height:16px!important;padding:0 12px!important;font-size:11px!important;border-radius:0 0 4px 4px}
+.business .section-tabs{margin-bottom:8px}.business .section-tabs span{padding:9px 18px}
+.business .cards{gap:12px;margin-bottom:10px}.business .metric{height:88px;padding:14px 18px}
+.main>.cards{gap:12px;margin:0 0 12px}.main .metric{height:100px;padding:12px 14px}.main .metric-value{margin:13px 0 10px}
+.business .special-strip{gap:18px;padding:0 10px 8px}
+.business .el-table th.el-table__cell,.main .el-table th.el-table__cell{height:38px;padding:7px 0}
+.business .el-table td.el-table__cell{height:46px;padding:9px 0}.main .el-table td.el-table__cell{padding:8px 0}
+.el-dialog__header{padding:16px 20px}.el-dialog__body{padding:14px 20px}.el-dialog__footer{padding:10px 20px}
+.detail-grid{gap:6px 20px;margin:8px 0 14px}.detail-grid>div{padding:6px 0}
+.el-dialog .ledger th,.el-dialog .ledger td,.el-dialog .rebate-table th,.el-dialog .rebate-table td{padding:9px 12px}
+.el-dialog .form-row,.el-dialog .edit-field{margin-bottom:12px}.el-dialog .hint{margin-top:10px}
+.business .foot,.main .foot{padding-top:8px}
+@media(max-width:1500px){.main>.cards{gap:8px}.main .metric{padding:12px 10px}.main .metric-value{font-size:18px}}
+
+.summary-actions{display:flex;justify-content:center;gap:3px 8px;flex-wrap:wrap}.summary-actions .el-button{line-height:20px}
+
+.summary-money{white-space:pre-line;display:inline-block;font-variant-numeric:tabular-nums}
+
+.original-report-table .el-table__header-wrapper .cell,.original-report-table .el-table__fixed-header-wrapper .cell{white-space:nowrap}
