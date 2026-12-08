@@ -1,0 +1,2 @@
+
+.uploaded-pdf-preview{width:min(1100px,92vw);height:86vh;padding:0;border:0;border-radius:8px;box-shadow:0 20px 70px #14284155}.uploaded-pdf-preview::backdrop{background:#15243888}.uploaded-pdf-preview header{height:52px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6ebf3;font:600 13px Arial}.uploaded-pdf-preview button{font:13px Arial;background:white;border:1px solid #d8dfeb;border-radius:4px;padding:6px 16px;cursor:pointer}.uploaded-pdf-preview iframe{width:100%;height:calc(100% - 53px);border:0}

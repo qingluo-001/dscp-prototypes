@@ -1,0 +1,20 @@
+/* Page composition around genuine Vue2 kit controls; does not modify the kit runtime. */
+.invoice-code-filter>span,.field>span:has([data-dscp-component="custom-select"]){display:block;width:100%;min-width:0}
+.invoice-code-filter .el-popover__reference-wrapper,.field .el-popover__reference-wrapper{display:block;width:100%;min-width:0}
+.invoice-code-filter .dscp-custom-select__reference,.field .dscp-custom-select__reference{width:100%;min-width:0}
+.common-issuer-dialog .bd-rich-content{min-height:120px;max-height:220px;border:1px solid #dce4ee;border-top:0;border-radius:0 0 4px 4px;box-sizing:border-box;padding:10px;line-height:1.7}
+@media(max-width:760px){
+ .bd .filters{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ .bd .filters>*{width:100%!important;max-width:none!important;min-width:0!important}
+ .bd .filters>span,.bd .filters .el-popover__reference-wrapper{display:block;width:100%!important}
+ .bd .filters .dscp-custom-select__reference,.bd .filters .dscp-custom-select__reference>.el-select{width:100%!important;max-width:none!important}
+ .bd .filters .invoice-code-filter .dscp-custom-select__reference>.el-select>.el-input>input.el-input__inner,
+ .bd .dscp-custom-select__reference>.el-select>.el-input>input.el-input__inner{height:44px!important;min-height:44px!important;line-height:normal!important;font-size:16px!important}
+ .bd .dscp-custom-select__reference .el-input__icon{height:44px!important;line-height:44px!important}
+ .bd .dscp-custom-select__reference>.el-select:has(.el-select__tags)>.el-input>input.el-input__inner{height:auto!important;min-height:44px!important}
+ .bd .invoice-code-filter>label{margin-bottom:7px}
+}
+
+.invoice-issuer-overrides{padding-top:16px;margin-top:16px;border-top:1px solid #e4eaf2}.invoice-issuer-overrides h3{font-size:15px;margin:0 0 16px}.invoice-issuer-overrides .el-upload,.invoice-issuer-overrides .el-upload-dragger{width:100%;box-sizing:border-box}.invoice-issuer-overrides .el-upload-dragger{height:100px;display:flex;align-items:center;justify-content:center}.invoice-issuer-overrides .grid{margin-bottom:16px}.customer-mobile-meta{font-size:13px;color:#6b7e96;line-height:1.6;margin-bottom:14px}.status-void{background:#f4eef3!important;color:#8b5976!important;border-color:#e7d6e1!important}.status-failed{background:#fff0f1!important;color:#b24755!important}.bd .sticky .el-button--danger{margin-left:0}
+
+.uploaded-pdf-preview{width:min(1100px,92vw);height:86vh;padding:0;border:0;border-radius:8px;box-shadow:0 20px 70px #14284155}.uploaded-pdf-preview::backdrop{background:#15243888}.uploaded-pdf-preview header{height:52px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6ebf3;font:600 13px Arial}.uploaded-pdf-preview button{font:13px Arial;background:white;border:1px solid #d8dfeb;border-radius:4px;padding:6px 16px;cursor:pointer}.uploaded-pdf-preview iframe{width:100%;height:calc(100% - 53px);border:0}

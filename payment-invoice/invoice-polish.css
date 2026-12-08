@@ -1,0 +1,434 @@
+/* V57: shared workspace polish; business model and invoice PDF typography unchanged. */
+/* Primary navigation: soft segmented surface; secondary navigation: text with short indicator. */
+html body :is(.admin,.bd) .revision-module-nav{display:inline-flex!important;align-items:center!important;gap:4px!important;width:max-content!important;max-width:100%!important;height:46px!important;min-height:46px!important;margin:0 0 22px!important;padding:5px!important;border:1px solid #e7ecf3!important;border-radius:10px!important;background:#f3f6fa!important;box-sizing:border-box;overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:thin;vertical-align:top}
+html body :is(.admin,.bd) .revision-module-nav .el-button{flex:0 0 auto!important;position:relative;width:auto!important;min-width:98px!important;height:34px!important;min-height:34px!important;margin:0!important;padding:0 18px!important;border:1px solid transparent!important;border-radius:7px!important;background:transparent!important;color:#64748b!important;font-size:13px!important;font-weight:400!important;line-height:1.3!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;box-shadow:none!important;transition:background-color .16s,color .16s,box-shadow .16s}
+html body :is(.admin,.bd) .revision-module-nav .el-button>span{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+html body :is(.admin,.bd) .revision-module-nav .el-button:hover{background:#e9eff7!important;color:#285f9e!important}
+html body :is(.admin,.bd) .revision-module-nav .el-button--primary{background:#fff!important;border-color:#e3eaf4!important;color:#227de5!important;font-weight:600!important;box-shadow:0 2px 5px #1838590d!important}
+html body :is(.admin,.bd) .revision-module-nav .el-button--primary:after{display:none!important}
+html body .payment-workspace .payment-tabs{display:flex!important;align-items:stretch;gap:12px!important;margin:4px 0 16px!important;padding:0!important;border-bottom:1px solid #e7edf4!important;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:thin}
+html body .payment-workspace .payment-tabs .el-button{flex:0 0 auto;position:relative;height:42px!important;min-height:42px!important;min-width:86px;margin:0!important;padding:0 14px!important;border:0!important;border-radius:5px 5px 0 0!important;background:transparent!important;color:#718096!important;font-size:13px!important;font-weight:400!important;line-height:1.3!important;display:inline-flex;align-items:center;justify-content:center;box-shadow:none!important;transition:color .16s,background-color .16s}
+html body .payment-workspace .payment-tabs .el-button:hover{background:#f7faff!important;color:#287ddf!important}
+html body .payment-workspace .payment-tabs .el-button--primary{color:#227de5!important;font-weight:600!important;background:linear-gradient(0deg,#f1f7ff00,#f1f7ff80)!important}
+html body .payment-workspace .payment-tabs .el-button--primary:after{content:'';position:absolute;left:50%;right:auto;bottom:0;width:24px;height:3px;transform:translateX(-50%);border-radius:3px;background:#409eff}
+/* Status navigation: plain labels, short active underline, no counters. */
+html body :is(.admin,.bd) .receipt-state-tabs{display:flex!important;align-items:stretch!important;gap:12px!important;max-width:100%;margin:4px 0 14px!important;padding:0!important;border-bottom:1px solid #e7edf4!important;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;box-sizing:border-box}
+html body :is(.admin,.bd) .receipt-state-tabs .el-button{position:relative;flex:0 0 auto;display:inline-flex!important;align-items:center;justify-content:center;min-width:82px;height:42px!important;min-height:42px!important;margin:0!important;padding:0 12px!important;border:0!important;border-radius:4px 4px 0 0!important;font-size:13px!important;line-height:1.3!important;background:transparent!important;box-shadow:none!important;color:#718096!important;font-weight:400!important}
+html body :is(.admin,.bd) .receipt-state-tabs .el-button:hover{color:#287ddf!important;background:#f7faff!important}
+html body :is(.admin,.bd) .receipt-state-tabs .el-button--primary{color:#227de5!important;font-weight:600!important}
+html body :is(.admin,.bd) .receipt-state-tabs .el-button--primary:after{content:'';position:absolute;bottom:0;left:50%;width:24px;height:3px;transform:translateX(-50%);border-radius:3px;background:#409eff}
+body .el-pagination{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:5px;margin:18px 0 0!important;padding:0!important;max-width:100%;box-sizing:border-box;text-align:right}
+body .el-dialog{display:flex;flex-direction:column;max-height:calc(100dvh - 32px)!important;margin-top:16px!important;overflow:hidden}
+body .el-dialog__header,body .el-dialog__footer{flex:0 0 auto}
+body .el-dialog__body{flex:1 1 auto;min-height:0;max-height:none!important;overflow:auto;overscroll-behavior:contain}
+body .el-dialog .grid>.field:only-child{grid-column:1/-1}
+body .actions{gap:8px}
+body .actions .el-button+.el-button{margin-left:0}
+body .payment-filters>.actions{margin-left:0!important}
+body .revision-filterbar .field label{line-height:1.4}
+body .revision-module-nav .el-button:focus-visible,body .payment-tabs .el-button:focus-visible,body .receipt-state-tabs .el-button:focus-visible{outline:2px solid #96c5ff!important;outline-offset:1px}
+@media(max-width:760px){
+ html body :is(.admin,.bd) .revision-module-nav{display:flex!important;width:100%!important;height:56px!important;min-height:56px!important;margin-bottom:18px!important;gap:4px!important;flex-wrap:nowrap!important;padding:5px!important;scroll-padding-inline:8px}
+ html body :is(.admin,.bd) .revision-module-nav .el-button{height:44px!important;min-height:44px!important;min-width:88px!important;padding:0 12px!important}
+ body .receipt-state-tabs{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:thin;padding-bottom:7px!important}
+ body .receipt-state-tabs .el-button{flex:0 0 auto;min-height:44px!important;padding:8px 12px!important;white-space:nowrap}
+ html body .payment-workspace .payment-tabs{gap:8px!important}
+ html body .payment-workspace .payment-tabs .el-button{height:44px!important;min-height:44px!important;padding:0 12px!important}
+ body .el-dialog{width:calc(100vw - 24px)!important;margin:12px auto!important;max-height:calc(100dvh - 24px)!important}
+ body .el-dialog__body{padding:16px!important}
+ body .el-pagination{gap:4px;font-size:13px;justify-content:flex-end}
+ body .el-pagination button,body .el-pagination .el-pager li{min-width:36px;min-height:40px;line-height:40px}
+}
+
+/* V61: full-width editor aligned with the operations lists. */
+html body .admin:has(.bd-compose-layout)>.content{width:100%!important;max-width:none!important;margin:0!important;padding:16px 20px 30px!important;box-sizing:border-box}
+html body .bd.bd-enhanced:has(.bd-compose-layout)>.content{width:100%!important;max-width:none!important;margin:0!important;padding:18px 24px 32px!important;box-sizing:border-box}
+html body .admin .shared-ops-editor>.content{width:100%!important;max-width:none!important;margin:0!important;padding:0 0 110px!important}
+html body .bd-compose-layout{width:100%;min-width:0;margin-left:0!important;margin-right:0!important;gap:18px}
+html body .bd-compose-form,html body .bd-document-panel{min-width:0}
+@media(max-width:760px){html body .admin:has(.bd-compose-layout)>.content,html body .bd.bd-enhanced:has(.bd-compose-layout)>.content{padding:14px 12px 28px!important}html body .admin .shared-ops-editor>.content{padding:0 0 110px!important}}
+
+/* V64 operations lists inherit Payment's filter / toolbar / status / table order. */
+html body .admin .ops-payment-layout .filters{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:10px 18px!important;flex-wrap:wrap!important;margin:0 0 12px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html body .admin .ops-payment-layout .revision-search-field{display:flex!important;align-items:center!important;gap:10px!important;width:auto!important;min-width:0!important;flex:0 1 auto!important;margin:0!important}
+html body .admin .ops-payment-layout .revision-search-field>label{flex:0 0 auto;white-space:nowrap;margin:0!important;font-size:13px!important;font-weight:400}
+html body .admin .ops-payment-layout .revision-search-field>.el-select,html body .admin .ops-payment-layout .revision-search-field>.revision-batch-input,html body .admin .ops-payment-layout .revision-search-field>[data-dscp-component]{width:200px!important;max-width:200px!important;min-width:160px}
+html body .admin .ops-payment-layout .shared-issuer-search .revision-batch-input{width:280px!important;max-width:280px!important}
+html body .admin .ops-payment-layout .ops-payment-toolbar{display:flex;justify-content:flex-start;align-items:center;gap:8px;margin:0 0 14px;padding:0;min-height:28px}
+html body .admin .ops-payment-layout .ops-payment-toolbar .el-button{height:28px!important;min-height:28px!important;padding:0 12px!important;line-height:1.25!important;border-radius:3px!important;font-size:13px!important;background:#ecf5ff!important;border-color:#b3d8ff!important;color:#409eff!important}
+html body .admin .ops-payment-layout .shared-invoice-tabs{margin:0 0 10px!important}
+html body .admin .ops-payment-layout .receipt-state-tabs{margin:0 0 14px!important}
+@media(max-width:760px){html body .admin .ops-payment-layout .revision-search-field{flex:1 1 100%!important}html body .admin .ops-payment-layout .revision-search-field>label{min-width:90px}html body .admin .ops-payment-layout .revision-search-field>.revision-batch-input,html body .admin .ops-payment-layout .revision-search-field>[data-dscp-component]{flex:1!important;max-width:none!important}html body .admin .ops-payment-layout .ops-payment-toolbar .el-button{height:44px!important;min-height:44px!important}}
+
+/* V65: all workspace search labels sit to the left of their controls. */
+html body .revision-content .filters{display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:wrap!important;gap:10px 18px!important}
+html body .revision-content .filters .field{display:flex!important;align-items:center!important;gap:10px!important;width:auto!important;min-width:0!important;flex:0 1 auto!important;margin:0!important}
+html body .revision-content .filters .field>label{flex:0 0 auto!important;margin:0!important;white-space:nowrap;line-height:1.4;font-size:13px!important;font-weight:400!important}
+html body .revision-content .filters .field>.el-select,html body .revision-content .filters .field>.revision-batch-input,html body .revision-content .filters .field>[data-dscp-component]{width:200px!important;max-width:200px!important;min-width:150px}
+html body .revision-content .filters .actions{margin-left:0!important;align-self:center!important;padding:0!important}
+@media(max-width:760px){html body .revision-content .filters .field{flex:1 1 100%!important}html body .revision-content .filters .field>label{min-width:92px;white-space:normal;max-width:135px}html body .revision-content .filters .field>.el-select,html body .revision-content .filters .field>.revision-batch-input,html body .revision-content .filters .field>[data-dscp-component]{flex:1 1 0!important;min-width:0!important;max-width:none!important;width:auto!important}}
+
+@media(max-width:760px){html body :is(.admin,.bd) .receipt-state-tabs .el-button{height:44px!important;min-height:44px!important}}
+
+/* V69 related invoices use the same table fields on desktop and mobile. */
+.customer-related-invoice-table .cell{line-height:1.6;word-break:normal}.customer-related-invoice-table .actions{flex-wrap:wrap;gap:8px}.customer-related-invoice-table .el-table__body-wrapper{overflow-x:auto}.customer-related-invoices-dialog .el-dialog__body{padding:18px 20px!important}
+@media(max-width:760px){.customer-related-invoices-dialog .el-dialog__body{padding:12px!important}.customer-related-invoice-table .el-button{min-height:44px!important}}
+
+/* V71: business UI typography only; SVG/PDF invoice text is untouched. */
+html body :is(.admin,.bd){font-size:13px!important}
+html body :is(.admin,.bd) :is(h1,h2,h3,h4,p,small,label,legend,th,td,dt,dd,.muted,.el-button,.el-button span,.el-input__inner,.el-textarea__inner,.el-select__tags-text,.el-checkbox__label,.el-radio__label,.el-dialog__title,.el-form-item__label,.el-form-item__error,.el-pagination,.el-pagination span,.el-pager li,.el-tabs__item,.el-tag,.el-dropdown,.el-dropdown-link,.field,.pill,.save-state,.bd-readonly-value,.bd-rich-content,.bd-total-row,.bd-total-row strong){font-size:13px!important}
+html body :is(.el-select-dropdown__item,.el-dropdown-menu__item,.el-message-box__title,.el-message-box__message,.el-message__content){font-size:13px!important}
+html body .invoice-primary-row-actions{gap:8px!important;align-items:center;justify-content:flex-start}
+html body .invoice-primary-row-actions .el-button{white-space:nowrap}
+
+/* Shared list actions: blue text links across operations, English workspace and related tables. */
+html body :is(.admin,.bd) .el-table .actions{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;flex-wrap:wrap;row-gap:4px!important}
+html body :is(.admin,.bd) .el-table .el-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:auto!important;min-height:24px!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;font-size:13px!important;font-weight:400!important;line-height:1.5!important;white-space:nowrap;color:#409eff!important}
+html body :is(.admin,.bd) .el-table .el-button:not(.is-disabled):hover{color:#66b1ff!important;background:transparent!important}
+html body :is(.admin,.bd) .el-table .el-button:not(.is-disabled):active{color:#1675e8!important}
+html body :is(.admin,.bd) .el-table .el-button.is-disabled{color:#b4bdca!important;cursor:not-allowed!important;background:transparent!important}
+html body :is(.admin,.bd) .el-table .prototype-row-actions-column .cell{text-align:center!important}
+html body :is(.admin,.bd) .el-table .el-button:focus-visible{outline:2px solid #9acaff!important;outline-offset:3px;border-radius:2px!important}
+@media(max-width:760px){html body :is(.admin,.bd) .el-table .el-button{min-height:44px!important}html body :is(.admin,.bd) .el-table .actions{column-gap:10px!important}}
+
+/* V74: Payment invoice cell has one linked-count entry; actions live in its dialog. */
+.invoice-linked-count{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;line-height:1.5}.invoice-linked-count>.el-button{min-width:16px}.invoice-linked-count>.el-button:not(.is-disabled){color:#409eff!important;text-decoration:underline;text-underline-offset:3px}
+
+/* V78: mobile row actions keep the desktop link appearance and a full touch target. */
+html body :is(.admin,.bd) .bd-mobile-row-actions,html body :is(.admin,.bd) .bd-mobile-invoice>.invoice-primary-row-actions{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;flex-wrap:wrap!important}
+html body :is(.admin,.bd) .bd-mobile-row-actions .el-button,html body :is(.admin,.bd) .bd-mobile-invoice>.invoice-primary-row-actions .el-button{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;color:#409eff!important;font-size:13px!important;font-weight:400!important;line-height:1.5!important;white-space:nowrap}
+html body :is(.admin,.bd) :is(.bd-mobile-row-actions,.bd-mobile-invoice>.invoice-primary-row-actions) .el-button.is-disabled{color:#b4bdca!important;cursor:not-allowed!important}
+html body :is(.admin,.bd) :is(.bd-mobile-row-actions,.bd-mobile-invoice>.invoice-primary-row-actions) .el-button:focus-visible{outline:2px solid #9acaff!important;outline-offset:3px}
+
+html body :is(.admin,.bd) .el-table .receipt-row-actions{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;flex-wrap:wrap;white-space:normal}
+
+/* V79 original operations login layout, translated to English. */
+html body .bd.bd-ops-login{display:flex!important;align-items:center!important;justify-content:center!important;flex-direction:column;position:relative;width:100%;min-height:100dvh;height:auto!important;padding:32px 20px 65px!important;box-sizing:border-box;background:#28313d url('assets/operations-login-background.jpg') center center/cover no-repeat!important}
+html body .bd.bd-ops-login .ops-login-center{width:400px;max-width:100%}
+html body .bd.bd-ops-login section.ops-login-card{width:400px!important;max-width:100%!important;margin:0!important;padding:25px 25px 28px!important;border:0!important;border-top:0!important;border-radius:6px!important;background:#fff!important;box-shadow:0 8px 32px #101b2c18!important}
+html body .bd.bd-ops-login .ops-login-title{margin:15px 0 14px!important;font-size:20px!important;font-weight:600!important;line-height:1.35;letter-spacing:0!important;text-align:center;color:#707070!important}
+html body .bd.bd-ops-login .ops-login-field{margin-bottom:22px}
+html body .bd.bd-ops-login .ops-login-field .el-input,html body .bd.bd-ops-login .ops-login-field .el-input__inner{height:38px!important;line-height:38px!important;width:100%!important;font-size:13px!important}
+html body .bd.bd-ops-login .ops-login-field .el-input__prefix{left:5px;color:#b9bec8}
+html body .bd.bd-ops-login .ops-login-field .el-input__icon{line-height:38px!important}
+html body .bd.bd-ops-login .ops-login-remember{display:flex;align-items:center;min-height:20px;margin:0 0 25px!important;font-size:13px!important}
+html body .bd.bd-ops-login .ops-login-submit{width:100%!important;height:38px!important;min-height:38px!important;padding:0 15px!important;border-radius:4px!important;font-size:13px!important;line-height:1.3!important}
+html body .bd.bd-ops-login .ops-login-demo{margin-top:12px;color:#fff;font-size:13px;line-height:1.6;text-shadow:0 1px 2px #0008}
+html body .bd.bd-ops-login .ops-login-demo>summary{cursor:pointer;text-align:center}
+html body .bd.bd-ops-login .ops-login-demo p{margin:10px 0 4px;color:#fff}
+html body .bd.bd-ops-login .ops-login-demo .el-button{color:#fff!important}
+html body .bd.bd-ops-login .ops-login-footer{position:absolute;bottom:16px;left:12px;right:12px;text-align:center;color:#fff;font-size:13px;text-shadow:0 1px 3px #0009}
+html body .bd-compose-form .bd-item-numbers{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:760px){html body .bd.bd-ops-login{padding:24px 16px 60px!important}html body .bd.bd-ops-login section.ops-login-card{padding:22px 22px 25px!important}html body .bd.bd-ops-login .ops-login-title{font-size:18px!important}html body .bd.bd-ops-login .ops-login-field .el-input,html body .bd.bd-ops-login .ops-login-field .el-input__inner,html body .bd.bd-ops-login .ops-login-submit{height:44px!important;min-height:44px!important;line-height:44px!important}html body .bd.bd-ops-login .ops-login-remember{min-height:44px;margin-bottom:16px!important}html body .bd-compose-form .bd-item-numbers{grid-template-columns:1fr 1fr!important}}
+
+/* V80 both display checkboxes use the lightweight Ship To style. */
+html body .invoice-line-column-options{padding:14px 0!important;margin:0 0 16px!important;background:transparent!important;border:0!important;border-top:1px solid #e5ebf3!important;border-radius:0!important;box-shadow:none!important}
+html body .invoice-line-column-options>.field>label{display:none!important}
+html body :is(.invoice-line-column-checks,.v53-shipping) .el-checkbox{display:inline-flex;align-items:center;min-height:28px;margin:0;font-weight:400!important}
+html body :is(.invoice-line-column-checks,.v53-shipping) .el-checkbox__label{font-size:13px!important;font-weight:400!important;line-height:1.5;padding-left:8px;color:#52677f}
+html body :is(.invoice-line-column-checks,.v53-shipping) .el-checkbox__inner{width:14px;height:14px;border-radius:2px}
+html body .invoice-line-column-options>small{margin-top:7px;font-size:13px;line-height:1.6}
+@media(max-width:760px){html body :is(.invoice-line-column-checks,.v53-shipping) .el-checkbox{min-height:44px}}
+
+/* V80 shared invoice editor: left labels, right controls on all three views. */
+html body .bd-compose-form{--invoice-label-width:120px}
+html body .bd.bd-module-workspace .bd-compose-form{--invoice-label-width:142px}
+html body .bd-compose-form .grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))!important;gap:14px 18px!important}
+html body .bd-compose-form .field{display:flex!important;align-items:center!important;gap:12px!important;min-width:0;width:100%;margin:0!important}
+html body .bd-compose-form .field>label{flex:0 0 var(--invoice-label-width);width:var(--invoice-label-width);max-width:var(--invoice-label-width);margin:0!important;padding:0!important;line-height:1.5!important;white-space:normal;font-weight:400!important;font-size:13px!important;color:#52677f}
+html body .bd-compose-form .field>:not(label){flex:1 1 0;min-width:0;max-width:100%}
+html body .bd-compose-form .field:has(>.el-textarea),html body .bd-compose-form .field:has(>.el-upload){align-items:flex-start!important}
+html body .bd-compose-form .field:has(>.el-textarea)>label,html body .bd-compose-form .field:has(>.el-upload)>label{padding-top:6px!important}
+html body .bd-compose-form .field>.el-select,html body .bd-compose-form .field>.el-input,html body .bd-compose-form .field>.el-input-number,html body .bd-compose-form .field>.el-textarea{width:100%!important}
+html body .bd-compose-form .bd-v2-section{padding:18px 20px!important;margin:0 0 14px!important;border-radius:8px!important;border-color:#e2e8f0!important;box-shadow:0 1px 4px #18385903!important;scroll-margin-top:76px}
+html body .bd-compose-form .bd-section-title{margin-bottom:16px!important;padding-bottom:10px;border-bottom:1px solid #edf1f6}
+html body .bd-compose-form .bd-section-title h2{font-weight:600!important;color:#29425f}
+html body .bd-compose-form .bd-invoice-item{padding:14px!important;border-radius:6px!important;background:#fff!important}
+html body .bd-compose-form .bd-item-numbers{gap:12px!important;margin-top:12px}
+html body .bd-compose-form .bd-item-numbers .field{gap:8px!important}
+html body .bd-compose-form .bd-item-numbers .field>label{flex-basis:76px;width:76px;max-width:76px}
+html body .bd-compose-form .bd-tax-row{display:flex!important;flex-wrap:wrap;align-items:center;gap:10px 14px!important}
+html body .bd-compose-form .bd-tax-row>.field{flex:1 1 230px;width:auto!important}
+html body .bd-compose-form .bd-tax-row>.field>label{flex-basis:76px;width:76px;max-width:76px}
+html body .bd-compose-form .bd-library-action{margin-top:18px;gap:12px;flex-wrap:wrap}
+html body .bd-compose-form .bd-readonly-value,html body .bd-compose-form .bd-line-total{padding:3px 0;line-height:1.6}
+html body .bd-compose-form .bd-rich-editor{border-radius:5px;overflow:hidden;border-color:#dce5f0}
+html body .bd-compose-form .v53-shipping{margin-top:16px;padding-top:12px}
+html body .bd-compose-form .v53-shipping-fields{margin-top:12px}
+html body .bd-enhanced:has(.bd-compose-layout) .sticky{border:1px solid #e1e7f0;border-radius:7px;box-shadow:0 -3px 12px #24395406;padding:12px 16px!important;gap:10px}
+@media(max-width:760px){html body .bd-compose-form,html body .bd.bd-module-workspace .bd-compose-form{--invoice-label-width:100px}html body .bd-compose-form .grid{grid-template-columns:1fr!important;gap:14px!important}html body .bd-compose-form .field{gap:10px!important}html body .bd-compose-form .bd-v2-section{padding:16px 12px!important}html body .bd-compose-form .bd-item-numbers,html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:1fr!important}html body .bd-compose-form .bd-item-numbers .field>label,html body .bd-compose-form .bd-tax-row>.field>label{flex-basis:100px;width:100px;max-width:100px}html body .bd-compose-form .bd-tax-row>.field{flex-basis:100%}html body .bd-compose-form .bd-library-action>span{width:100%;padding-left:0}}
+
+.invoice-issuer-overrides>h3{font-size:13px!important;font-weight:600!important;margin:0 0 8px!important}.invoice-issuer-overrides>.invoice-issuer-scope-note{margin:0 0 16px!important;font-size:13px!important;line-height:1.6;color:#8391a5}.invoice-issuer-overrides .grid+.grid{margin-top:16px}
+
+/* Keep upload controls and their remove links together to the right of each label. */
+html body .bd-compose-form .field:has(.el-upload){display:grid!important;grid-template-columns:var(--invoice-label-width) minmax(0,1fr)!important;align-items:start!important;gap:8px 12px!important}html body .bd-compose-form .field:has(.el-upload)>label{grid-column:1;grid-row:1/3;padding-top:6px!important}html body .bd-compose-form .field:has(.el-upload)>:not(label){grid-column:2;min-width:0;width:100%}html body .bd-compose-form .field:has(.el-upload)>.el-button{width:auto!important;justify-self:start;padding:0!important}html body .bd-compose-form .field .el-upload-dragger{width:100%!important;min-height:92px}
+
+/* V81 a consistent editor grid, restrained hierarchy and predictable spacing. */
+html body .bd-compose-layout{grid-template-columns:minmax(0,1.35fr) minmax(340px,.85fr)!important;gap:20px!important}
+html body .bd-compose-form{container-type:inline-size;--invoice-label-width:112px}
+html body .bd.bd-module-workspace .bd-compose-form{--invoice-label-width:124px}
+html body .bd-compose-form .grid{grid-template-columns:1fr!important;gap:16px 24px!important}
+html body .bd-compose-form .field{min-height:32px;gap:12px!important}
+html body .bd-compose-form .field>label{color:#526174!important;line-height:1.5!important}
+html body .bd-compose-form .bd-v2-section{padding:20px!important;margin-bottom:16px!important;border:1px solid #e2e8f0!important;border-radius:8px!important;box-shadow:none!important}
+html body .bd-compose-form .bd-section-title{margin-bottom:18px!important;padding-bottom:12px!important;border-color:#e9edf3!important}
+html body .bd-compose-form .bd-section-title h2{font-size:14px!important;line-height:1.5!important;font-weight:600!important}
+html body .bd-compose-form .field .el-textarea__inner{min-height:76px!important;line-height:1.65!important;resize:vertical}
+html body .bd-compose-form .invoice-issuer-overrides{margin-top:20px;padding-top:18px;border-top:1px solid #e9edf3}
+html body .bd-compose-form .invoice-issuer-overrides>h3{margin-bottom:6px!important}
+html body .bd-compose-form .invoice-issuer-scope-note{line-height:1.6!important;margin-bottom:18px!important}
+html body .bd-compose-form .bd-invoice-item{padding:16px!important;border-color:#e1e7ef!important;background:#fff!important;margin-bottom:12px!important}
+html body .bd-compose-form .bd-item-header{padding-bottom:12px;border-bottom:1px solid #edf1f5;margin-bottom:16px!important;gap:12px;flex-wrap:wrap}
+html body .bd-compose-form .bd-item-header>span{text-transform:none;letter-spacing:0;color:#526174;font-weight:600}
+html body .bd-compose-form .bd-item-numbers,html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:1fr!important;gap:14px!important;margin-top:16px!important}
+html body .bd-compose-form .bd-item-numbers .field>label,html body .bd-compose-form .bd-tax-row>.field>label{flex-basis:var(--invoice-label-width)!important;width:var(--invoice-label-width)!important;max-width:var(--invoice-label-width)!important}
+html body .bd-compose-form .bd-item-taxes{border-top:1px solid #edf1f5;padding-top:12px;margin-top:16px}
+html body .bd-compose-form .bd-rich-content{min-height:150px;line-height:1.75;padding:14px!important}
+html body .bd-compose-form .invoice-line-column-options{margin-bottom:16px!important;padding:0 0 12px!important;border-top:0!important;border-bottom:1px solid #e9edf3!important}
+html body .bd-compose-form .bd-readonly-value{display:flex;align-items:center;min-height:32px;line-height:1.5;color:#79889c}
+@container(min-width:700px){html body .bd-compose-form .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body .bd-compose-form .bd-item-numbers,html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:1060px){html body .bd-compose-layout{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:760px){html body aside.shell{display:none!important}html body main.admin{margin-left:0!important}html body .bd-compose-form,html body .bd.bd-module-workspace .bd-compose-form{--invoice-label-width:96px}html body .bd-compose-form .bd-v2-section{padding:16px 12px!important}html body .bd-compose-layout{gap:14px!important}html body .bd-compose-form .field{min-height:44px}html body .bd-compose-form .field>label{overflow-wrap:anywhere}html body .bd-compose-form .bd-item-header .actions{gap:8px;justify-content:flex-start}html body .bd-compose-form .bd-invoice-item{padding:12px!important}}
+
+/* V82 editor refinements: intrinsic form width, aligned controls and one mobile action layout. */
+html body .bd-compose-form .field{box-sizing:border-box;min-width:0}
+html body .bd-compose-form .field>label{overflow-wrap:normal;word-break:normal;hyphens:auto;text-align:left}
+html body .bd-compose-form .field>:not(label){box-sizing:border-box}
+html body .bd-compose-form .field .el-input__inner{min-width:0;max-width:100%;box-sizing:border-box}
+html body .bd-compose-form .field .el-input-number .el-input__inner{text-align:left!important}
+html body .bd-compose-form .invoice-type-field{align-items:flex-start!important;grid-column:1/-1}
+html body .bd-compose-form .invoice-type-field>label{padding-top:14px!important}
+html body .bd-compose-form .document-type-radios{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;min-width:0}
+html body .bd-compose-form .document-type-radios .el-radio{min-height:58px!important;align-items:center;padding:10px 12px!important;margin:0!important}
+html body .bd-compose-form .document-type-radio-copy{line-height:1.5;overflow-wrap:normal;word-break:normal}
+html body .bd-compose-form .bd-tax-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:center!important;gap:12px!important;padding:12px;background:#f8fafc;border:1px solid #e8edf3;border-radius:5px}
+html body .bd-compose-form .bd-tax-row>.field{grid-column:1/-1;width:100%!important;min-width:0!important}
+html body .bd-compose-form .bd-tax-row>.el-checkbox{margin:0!important;min-width:0}
+html body .bd-compose-form .bd-tax-row>.el-button{justify-self:end;max-width:none!important;min-width:44px;white-space:normal}
+html body .bd-compose-form .bd-item-taxes>.actions{justify-content:flex-start;gap:8px 12px}
+html body .bd-compose-form .bd-item-taxes>.actions>.el-select{min-width:140px;max-width:100%;width:180px}
+html body .bd-compose-form .bd-line-total{min-height:32px;display:flex;justify-content:flex-end;align-items:center;line-height:1.5!important;font-variant-numeric:tabular-nums}
+html body .bd-compose-form .bd-rich-toolbar{justify-content:flex-start;gap:4px 10px}
+html body .bd-compose-form .bd-rich-toolbar .el-button{margin:0!important;white-space:normal;line-height:1.4}
+html body .bd-compose-form .bd-rich-toolbar .el-button:last-child{margin-left:0!important}
+html body .bd-compose-form .v53-shipping-fields>.muted{display:block;margin:8px 0 0;line-height:1.6}
+html body .bd-compose-form .bd-library-action{justify-content:flex-start}
+html body .bd-compose-form .bd-library-action>span{line-height:1.6}
+html body .bd-enhanced:has(.bd-compose-layout) .heading{align-items:flex-start;gap:12px;margin-bottom:16px}
+html body .bd-enhanced:has(.bd-compose-layout) .heading h1{font-size:20px!important;line-height:1.4;margin:0 0 4px}
+html body .bd-enhanced:has(.bd-compose-layout) .heading small{line-height:1.6;display:block}
+html body .bd-enhanced:has(.bd-compose-layout) .form-anchors{gap:4px;padding:4px 8px;min-height:40px;margin-bottom:16px;top:8px}
+html body .bd-enhanced:has(.bd-compose-layout) .form-anchors a{display:flex;align-items:center;justify-content:center;min-height:32px;padding:4px 12px;white-space:nowrap}
+html body .bd-enhanced:has(.bd-compose-layout) .sticky{align-items:center;justify-content:flex-end;gap:8px!important}
+html body .bd-enhanced:has(.bd-compose-layout) .sticky>.el-button{margin:0!important;flex:0 0 auto;min-width:88px;white-space:normal!important;line-height:1.4!important;height:auto!important;min-height:32px!important;padding:6px 12px!important}
+html body .bd-enhanced:has(.bd-compose-layout) .sticky .save-state{display:flex;align-items:center;flex:1 1 160px;gap:8px;min-width:0;width:auto;margin-right:auto;line-height:1.5;flex-wrap:wrap}
+html body .bd-enhanced:has(.bd-compose-layout) .bd-preview-header{align-items:center;gap:8px;padding:12px 14px}
+html body .bd-enhanced:has(.bd-compose-layout) .bd-preview-header .el-button{margin:0;min-height:32px;white-space:normal;line-height:1.4}
+@container(min-width:700px){html body .bd-compose-form .bd-tax-row{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body .bd-compose-form .bd-tax-row>.field{grid-column:auto}}
+@container(min-width:900px){html body .bd-compose-form .document-type-radios{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media(max-width:1060px){html body .bd-compose-layout>.bd-document-panel{max-width:794px!important;width:100%;position:static!important}}
+@media(max-width:760px){
+ html body .bd-enhanced:has(.bd-compose-layout) .form-anchors{position:sticky;top:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;min-height:44px;padding:0 4px;margin-bottom:12px}
+ html body .bd-enhanced:has(.bd-compose-layout) .form-anchors a{min-height:44px;padding:4px 2px;font-size:13px!important}
+ html body .bd-compose-form .invoice-type-field{display:grid!important;grid-template-columns:var(--invoice-label-width) minmax(0,1fr);gap:10px!important}
+ html body .bd-compose-form .invoice-type-field>label{padding-top:10px!important}
+ html body .bd-compose-form .document-type-radios{grid-template-columns:1fr!important;width:100%}
+ html body .bd-compose-form .document-type-radios .el-radio{min-height:44px!important;padding:8px!important}
+ html body .bd-compose-form .document-type-radio-copy{font-size:13px!important;gap:2px}
+ html body .bd-compose-form .field .el-input__inner{height:44px!important;min-height:44px!important;line-height:normal!important}
+ html body .bd-compose-form .field .el-input__icon{line-height:44px!important}
+ html body .bd-compose-form .field .el-input-number{height:44px!important;line-height:44px!important}
+ html body .bd-compose-form .field:has(.el-upload){gap:8px 10px!important}
+ html body .bd-compose-form .field .el-upload-dragger{min-height:88px!important}
+ html body .bd-compose-form .bd-item-header{align-items:flex-start!important}
+ html body .bd-compose-form .bd-item-header .actions{flex:1 1 100%;gap:4px 12px!important;justify-content:flex-start}
+ html body .bd-compose-form .bd-item-header .el-button,html body .bd-compose-form .bd-item-taxes .el-button,html body .bd-compose-form .bd-rich-toolbar .el-button{min-height:44px!important;margin:0!important;padding:4px 2px!important}
+ html body .bd-compose-form .bd-basic-numbers>.field:last-child{grid-column:auto!important}
+ html body .bd-compose-form .bd-tax-row{padding:10px;gap:8px!important}
+ html body .bd-compose-form .bd-tax-row>.el-checkbox{min-height:44px;display:flex;align-items:center}
+ html body .bd-compose-form .bd-tax-row .el-checkbox__label{white-space:normal}
+ html body .bd-compose-form .bd-item-taxes>.actions>.el-select{flex:1 1 100%;width:100%;max-width:none}
+ html body .bd-enhanced:has(.bd-compose-layout) .sticky{position:fixed!important;left:8px!important;right:8px!important;bottom:0!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:auto!important;max-width:none!important;transform:none!important;padding:10px 12px calc(10px + env(safe-area-inset-bottom))!important;gap:8px!important;border-radius:8px 8px 0 0}
+ html body .bd-enhanced:has(.bd-compose-layout) .sticky .save-state{grid-column:1/-1;min-height:22px;width:100%;margin:0!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .sticky>.el-button{min-height:44px!important;min-width:0!important;width:100%!important;flex:auto!important;padding:6px 8px!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .content{padding-bottom:calc(200px + env(safe-area-inset-bottom))!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .bd-compose-layout{padding-bottom:0!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .bd-preview-header .el-button{min-height:44px}
+ html body .bd-enhanced:has(.bd-compose-layout) .bd-live-document{max-height:65dvh;overflow:auto}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog{display:flex;flex-direction:column;width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;margin:8px auto!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__header,html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__footer{flex:0 0 auto}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body{flex:1 1 auto;min-height:0;overflow:auto;max-height:none!important}
+ html body .bd-enhanced:has(.bd-compose-layout) .heading>.el-button{min-height:44px;white-space:normal}
+}
+
+@media(max-width:760px){
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field{display:flex;align-items:center;gap:10px;min-width:0}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field>label{flex:0 0 96px;width:96px;margin:0;font-size:13px;line-height:1.5;word-break:normal}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field>:not(label){flex:1 1 0;min-width:0;width:100%}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field:has(.el-textarea){align-items:flex-start}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field:has(.el-textarea)>label{padding-top:8px}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .field .el-input__inner{height:44px;line-height:normal}
+ html body .bd-enhanced:has(.bd-compose-layout) .el-dialog__body .grid{grid-template-columns:1fr!important}
+}
+
+/* V83 Items combines editable lines and totals in one section. */
+html body .bd-compose-form #line-items>.bd-section-title{margin-bottom:14px!important}
+html body .bd-compose-form #line-items>.invoice-line-column-options{padding-bottom:10px!important;margin-bottom:12px!important}
+html body .bd-compose-form .bd-invoice-item{padding:16px!important;border:1px solid #e1e7ef!important;border-radius:6px!important;margin-bottom:12px!important}
+html body .bd-compose-form .bd-item-header{display:flex;justify-content:space-between;align-items:center!important;gap:12px;padding:0 0 10px!important;margin:0 0 14px!important}
+html body .bd-compose-form .bd-item-header>.actions{justify-content:flex-end;gap:8px!important;flex-wrap:wrap}
+html body .bd-compose-form .bd-item-header .el-button{margin:0!important;line-height:1.4;padding:4px 0!important}
+html body .bd-compose-form .bd-item-numbers{display:grid!important;grid-template-columns:1fr!important;gap:14px 24px!important;margin-top:14px!important;align-items:center!important}
+html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:1fr!important}
+html body .bd-compose-form .bd-item-numbers .field>label{flex-basis:88px!important;width:88px!important;max-width:88px!important}
+html body .bd-compose-form .bd-item-numbers .field:last-child{min-width:0;grid-column:1/-1;padding-top:10px;border-top:1px solid #edf1f5}
+html body .bd-compose-form .bd-line-total{font-weight:600;color:#355472;overflow-wrap:anywhere;text-align:right}
+html body .bd-compose-form .bd-item-taxes{padding-top:12px;margin-top:14px;border-top:1px solid #edf1f5}
+html body .bd-compose-form #line-items>.actions{justify-content:flex-start;gap:8px;margin-top:4px}
+html body .bd-compose-form .invoice-project-totals{display:flex;flex-direction:column;width:100%;box-sizing:border-box;margin-top:20px;padding-top:16px;border-top:1px solid #dce5ef}
+html body .bd-compose-form .invoice-project-totals>h3{margin:0 0 10px;font-size:13px;font-weight:600;color:#526174}
+html body .bd-compose-form .invoice-project-totals>.bd-total-row{width:min(100%,420px);align-self:flex-end;align-items:center;min-height:36px;gap:16px;padding:7px 0;line-height:1.5}
+html body .bd-compose-form .invoice-project-totals>.bd-total-row>span{flex:1 1 auto;min-width:0;color:#65758a}
+html body .bd-compose-form .invoice-project-totals>.bd-total-row>strong{flex:0 1 65%;font-size:13px;line-height:1.5;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+html body .bd-compose-form .invoice-project-totals>.bd-total-large{padding-top:12px;margin-top:6px;border-top:1px solid #e5ebf4}
+html body .bd-compose-form .invoice-project-totals>.bd-total-large>strong{font-size:18px;color:#2674c6;font-weight:600}
+@container(min-width:650px){html body .bd-compose-form .bd-item-numbers,html body .bd-compose-form .bd-item-numbers.bd-basic-numbers{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body .bd-compose-form .bd-item-numbers.bd-basic-numbers>.field:last-child{grid-column:auto;padding-top:0;border-top:0}}
+@media(max-width:760px){
+ html body .bd-compose-form .bd-invoice-item{padding:12px!important}
+ html body .bd-compose-form .bd-item-header>.actions{flex:1 1 100%;justify-content:flex-start;gap:4px 12px!important}
+ html body .bd-compose-form .bd-item-header .el-button{min-height:44px!important}
+ html body .bd-compose-form .bd-item-numbers .field>label{flex-basis:96px!important;width:96px!important;max-width:96px!important}
+ html body .bd-compose-form .invoice-project-totals{margin-top:16px;padding-top:14px}
+ html body .bd-compose-form .invoice-project-totals>.bd-total-row{width:100%;min-height:40px}
+ html body .bd-enhanced:has(.bd-compose-layout) .content{padding-bottom:calc(160px + env(safe-area-inset-bottom))!important}
+}
+
+/* V84 compact editable item rows and a clean, right-aligned summary. */
+html body .bd-compose-form .bd-invoice-item{padding:12px 14px!important;margin-bottom:10px!important;background:#fff!important}
+html body .bd-compose-form .bd-item-header{padding-bottom:8px!important;margin-bottom:12px!important;border-bottom:1px solid #edf1f5}
+html body .bd-compose-form .invoice-item-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;align-items:center}
+html body .bd-compose-form .invoice-item-description{grid-column:1/-1}
+html body .bd-compose-form .invoice-item-main .field>label{flex-basis:80px!important;width:80px!important;max-width:80px!important}
+html body .bd-compose-form .invoice-item-result{padding:0!important;border:0!important}
+html body .bd-compose-form .invoice-item-quantity .invoice-item-result{grid-column:1/-1;background:#f7f9fc;border-radius:4px;padding:6px 10px!important;box-sizing:border-box}
+html body .bd-compose-form .invoice-item-main .bd-line-total{min-height:32px!important;font-variant-numeric:tabular-nums;text-align:right}
+html body .bd-compose-form .bd-item-taxes{padding-top:10px!important;margin-top:12px!important}
+html body .bd-compose-form .bd-item-taxes>.actions{margin-top:0;justify-content:flex-start!important;gap:8px 12px}
+html body .bd-compose-form .bd-item-taxes .bd-tax-row{background:#f8fafc;padding:10px!important;margin-top:8px!important;border-radius:4px}
+html body .bd-compose-form .invoice-project-totals{margin-top:18px!important;padding-top:12px!important;border-color:#dce5ef!important}
+html body .bd-compose-form .invoice-project-totals>h3{margin-bottom:6px!important}
+html body .bd-compose-form .invoice-project-totals>.bd-total-row{max-width:400px;width:100%;padding:6px 0!important;min-height:32px!important}
+html body .bd-compose-form .invoice-project-totals>.bd-total-large{margin-top:6px!important;padding:12px 14px!important;min-height:48px!important;border:1px solid #e2eaf4!important;border-radius:5px;background:#f5f8fd;box-sizing:border-box}
+html body .bd-compose-form .invoice-project-totals>.bd-total-large>span{font-weight:600;color:#355472}
+html body .bd-compose-form .invoice-project-totals>.bd-total-large>strong{font-size:18px!important;line-height:1.4!important}
+@container(min-width:900px){html body .bd-compose-form .invoice-item-main{grid-template-columns:minmax(250px,2fr) repeat(3,minmax(130px,1fr));gap:14px}html body .bd-compose-form .invoice-item-description{grid-column:auto}html body .bd-compose-form .invoice-item-quantity .invoice-item-result{grid-column:auto;background:none;padding:0!important}html body .bd-compose-form .invoice-item-basic{grid-template-columns:minmax(300px,2fr) repeat(2,minmax(180px,1fr))}}
+@media(max-width:760px){html body .bd-compose-form .invoice-item-main{grid-template-columns:1fr;gap:12px}html body .bd-compose-form .invoice-item-main>.field{grid-column:1!important}html body .bd-compose-form .invoice-item-main .field>label{flex-basis:96px!important;width:96px!important;max-width:96px!important}html body .bd-compose-form .bd-invoice-item{padding:12px!important}html body .bd-compose-form .invoice-project-totals>.bd-total-row{max-width:none;min-height:40px!important}}
+
+/* V86 shared editable tax dialog. */
+.invoice-tax-selection{display:flex;align-items:center;gap:12px}.invoice-tax-selection>label{flex:0 0 80px;font-size:13px;color:#526174}.invoice-tax-selected{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}.invoice-tax-tag{padding:4px 8px;background:#f3f7fc;border:1px solid #e1e8f1;border-radius:4px;font-size:13px;overflow-wrap:anywhere}.invoice-tax-dialog .el-dialog{display:flex;flex-direction:column;max-height:calc(100dvh - 32px);margin-top:16px!important}.invoice-tax-dialog .el-dialog__body{flex:1;min-height:0;overflow:auto}.invoice-tax-dialog .el-dialog__header,.invoice-tax-dialog .el-dialog__footer{flex-shrink:0}.invoice-tax-dialog .invoice-tax-add{justify-content:flex-start;margin:14px 0}.invoice-tax-editor{padding:16px;border:1px solid #e1e8f1;background:#f8fafc;border-radius:6px}.invoice-tax-editor .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.invoice-tax-editor .field{display:flex;align-items:center;gap:10px;min-width:0}.invoice-tax-editor .field>label{flex:0 0 80px;margin:0;font-size:13px}.invoice-tax-editor .field>.el-input{flex:1;min-width:0}.invoice-tax-editor>.actions{margin-top:14px;justify-content:flex-end;gap:8px}.invoice-tax-editor .el-checkbox{margin-right:auto}.invoice-tax-dialog .el-dialog__footer>.actions{justify-content:flex-end;gap:8px}.invoice-tax-dialog .el-button{margin-left:0!important}
+@media(max-width:760px){.invoice-tax-dialog .el-dialog{width:calc(100vw - 16px)!important;margin:8px auto!important;max-height:calc(100dvh - 16px)}.invoice-tax-dialog .el-dialog__body{padding:12px}.invoice-tax-editor{padding:12px}.invoice-tax-editor .grid{grid-template-columns:1fr}.invoice-tax-dialog .el-input__inner{height:44px!important;line-height:normal!important}.invoice-tax-dialog .el-checkbox,.invoice-tax-dialog .el-button{min-height:44px}.invoice-tax-dialog .el-checkbox{display:inline-flex;align-items:center}.invoice-tax-editor>.actions{flex-wrap:wrap}.invoice-tax-editor .el-checkbox{flex:1 1 100%}.invoice-tax-selection>label{flex-basis:96px}.invoice-tax-dialog .el-dialog__footer{padding-bottom:calc(12px + env(safe-area-inset-bottom))}}
+
+/* V87 saved items: concise description/amount/action table. */
+.invoice-saved-items-dialog .el-dialog{display:flex;flex-direction:column;max-height:calc(100dvh - 32px);margin-top:16px!important}.invoice-saved-items-dialog .el-dialog__header,.invoice-saved-items-dialog .el-dialog__footer{flex-shrink:0}.invoice-saved-items-dialog .el-dialog__body{flex:1;min-height:0;overflow:auto;padding:18px 20px}.invoice-saved-items-search{display:flex;align-items:center;gap:8px;margin:0 0 14px}.invoice-saved-items-search>.field{display:flex;align-items:center;gap:10px;flex:1;min-width:0}.invoice-saved-items-search label{flex:0 0 80px;margin:0;font-size:13px;color:#526174}.invoice-saved-items-search .el-input{flex:1;min-width:0}.saved-item-description{line-height:1.6;overflow-wrap:anywhere}.saved-item-description>span{display:block;color:#35465d}.saved-item-description>small{display:block;color:#8491a2;font-size:13px;line-height:1.6;margin-top:3px}.saved-item-amount{font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:#35465d}.invoice-saved-items-dialog .el-table td{padding:10px 0}.invoice-saved-items-dialog .el-dialog__footer>.actions{justify-content:flex-end}.invoice-saved-items-dialog .el-button{margin-left:0!important}
+@media(max-width:760px){.invoice-saved-items-dialog .el-dialog{width:calc(100vw - 16px)!important;margin:8px auto!important;max-height:calc(100dvh - 16px)}.invoice-saved-items-dialog .el-dialog__body{padding:12px}.invoice-saved-items-search{flex-wrap:wrap}.invoice-saved-items-search>.field{flex:1 1 100%}.invoice-saved-items-search label{flex-basis:96px}.invoice-saved-items-dialog .el-input__inner{height:44px!important;line-height:normal!important}.invoice-saved-items-dialog .el-button{min-height:44px}.invoice-saved-items-dialog .el-dialog__footer{padding-bottom:calc(12px + env(safe-area-inset-bottom))}}
+
+/* V88 DSCP branding and compact invoice editor navigation. Logo is an unmodified existing asset. */
+html body header.top.invoice-brandbar{height:62px!important;min-height:62px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:20px!important;box-sizing:border-box;padding:10px 20px!important;margin:0!important;width:100%!important;max-width:none!important;background:#3f6fb0!important;color:#fff!important;border:0!important;border-bottom:1px solid #315f9d!important;box-shadow:0 2px 8px #173a6610}
+html body .invoice-brand-identity{display:flex;align-items:center;gap:20px;min-width:0}
+html body .invoice-brand-logo{display:block;flex:0 0 auto;width:138px;height:40px;object-fit:contain;filter:brightness(0) invert(1)}
+html body .invoice-brand-divider{display:block;width:1px;align-self:stretch;background:#ffffff40;margin:5px 0}
+html body .invoice-brand-title{display:block!important;min-width:0;font-size:18px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:.1px;color:#fff!important;white-space:nowrap}
+html body .invoice-brand-utilities{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-width:0;flex-wrap:wrap}
+html body .invoice-brand-utilities a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:3px 10px;border:1px solid #ffffff45;border-radius:4px;font-size:13px!important;line-height:1.4;color:#fff!important;text-decoration:none;white-space:normal}
+html body .invoice-brand-utilities a:hover{background:#ffffff15;border-color:#ffffff80}
+html body .invoice-brand-utilities a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+html body .invoice-editor-banner{display:grid;grid-template-columns:minmax(140px,auto) minmax(0,1fr) auto;align-items:center;column-gap:24px;min-height:62px;padding:10px 16px;margin:0 0 16px;border:1px solid #e1e8f1;border-radius:7px;background:#fff;box-sizing:border-box;position:sticky;top:8px;z-index:7;box-shadow:0 2px 8px #21395404}
+html body .invoice-editor-title{min-width:0}
+html body .invoice-editor-title h1{margin:0!important;font-size:19px!important;font-weight:600!important;line-height:1.4!important;color:#263e5a;letter-spacing:0!important}
+html body .invoice-editor-title>div{min-width:0}
+html body .invoice-editor-banner .form-anchors{position:static!important;min-height:40px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:wrap!important;margin:0!important;padding:0 0 0 20px!important;gap:4px!important;border:0!important;border-left:1px solid #e7edf4!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;backdrop-filter:none!important}
+html body .invoice-editor-banner .form-anchors a{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px!important;padding:4px 12px!important;box-sizing:border-box;border-radius:4px;font-size:13px!important;line-height:1.4;color:#61758e}
+html body .invoice-editor-banner .form-anchors a:hover,html body .invoice-editor-banner .form-anchors a:focus-visible{color:#287cd8;background:#edf5ff}
+html body .invoice-editor-actions,html body .invoice-editor-actions>.actions{display:flex!important;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px!important;margin:0!important}
+html body .invoice-editor-actions .el-button{margin:0!important;min-height:32px!important;padding:4px 12px!important;line-height:1.4!important;font-size:13px!important}
+html body .invoice-editor-banner~.bd-compose-layout .bd-v2-section{scroll-margin-top:88px}
+@media(max-width:1100px){html body .invoice-editor-banner{column-gap:14px}html body .invoice-editor-banner .form-anchors{padding-left:12px!important}html body .invoice-editor-banner .form-anchors a{padding-left:8px!important;padding-right:8px!important}}
+@media(max-width:760px){
+ html body header.top.invoice-brandbar{height:auto!important;min-height:58px!important;padding:8px 12px!important;gap:12px!important;flex-wrap:wrap}
+ html body .invoice-brand-identity{gap:12px}
+ html body .invoice-brand-logo{width:112px;height:34px}
+ html body .invoice-brand-title{font-size:15px!important;white-space:normal}
+ html body .invoice-brand-utilities:empty{display:none}
+ html body .invoice-brand-utilities a{min-height:44px}
+ html body .invoice-editor-banner{grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:8px;padding:10px 12px 0;margin-bottom:12px;top:0;min-height:0}
+ html body .invoice-editor-title{grid-column:1;grid-row:1}
+ html body .invoice-editor-title h1{font-size:18px!important}
+ html body .invoice-editor-actions{grid-column:2;grid-row:1}
+ html body .invoice-editor-actions .el-button{min-height:44px!important;padding:4px 8px!important}
+ html body .invoice-editor-banner .form-anchors{grid-column:1/-1;grid-row:2;width:100%;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;padding:0!important;border:0!important;border-top:1px solid #edf1f5!important;min-height:44px!important;gap:0!important}
+ html body .invoice-editor-banner .form-anchors a{min-height:44px!important;padding:4px 2px!important}
+ html body .invoice-editor-banner~.bd-compose-layout .bd-v2-section{scroll-margin-top:116px}
+}
+
+@media(max-width:760px){html body .invoice-editor-title h1{overflow-wrap:anywhere}html body .invoice-editor-actions{max-width:min(58vw,260px)}}
+
+/* V89 header alignment: reserve room for branding and let navigation wrap as a unit. */
+html body .invoice-brand-identity{min-width:0;flex:1 1 auto;align-items:center}
+html body .invoice-brand-logo{object-position:left center}
+html body .invoice-brand-utilities{flex:0 1 auto;max-width:45%}
+html body .invoice-editor-banner{grid-template-columns:minmax(140px,.8fr) minmax(280px,1.2fr) auto;column-gap:20px}
+html body .invoice-editor-title h1{overflow-wrap:anywhere;word-break:normal}
+html body .invoice-editor-actions{min-width:0;max-width:300px}
+html body .invoice-editor-actions .el-button{white-space:normal!important}
+@media(max-width:1100px){html body .invoice-editor-banner{grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:6px;padding:10px 14px 0}html body .invoice-editor-title{grid-column:1;grid-row:1}html body .invoice-editor-actions{grid-column:2;grid-row:1}html body .invoice-editor-banner .form-anchors{grid-column:1/-1;grid-row:2;justify-content:flex-start!important;border:0!important;border-top:1px solid #edf1f5!important;padding:4px 0!important;width:100%}html body .invoice-editor-banner~.bd-compose-layout .bd-v2-section{scroll-margin-top:128px}}
+@media(max-width:760px){
+ html body header.top.invoice-brandbar{padding:10px 12px!important;row-gap:8px!important;column-gap:0!important}
+ html body .invoice-brand-identity{flex:1 1 100%;width:100%;gap:12px;min-height:36px}
+ html body .invoice-brand-title{flex:1;line-height:1.4!important}
+ html body .invoice-brand-divider{flex:0 0 1px;min-height:24px}
+ html body .invoice-brand-utilities{flex:1 1 100%;max-width:none;width:100%;justify-content:flex-end;gap:8px}
+ html body .invoice-editor-banner{grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:8px;padding:8px 12px 0}
+ html body .invoice-editor-actions{max-width:52vw}
+ html body .invoice-editor-banner .form-anchors{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important;padding:0!important;justify-content:stretch!important}
+ html body .invoice-editor-banner .form-anchors a{padding:4px 0!important;white-space:normal!important;line-height:1.4!important;min-height:44px!important;text-align:center}
+}
+@media(max-width:480px){
+ html body .invoice-brand-logo{width:104px;height:32px}
+ html body .invoice-brand-identity{gap:10px}
+ html body .invoice-brand-title{font-size:14px!important}
+ html body .invoice-editor-banner{grid-template-columns:minmax(0,1fr);row-gap:6px}
+ html body .invoice-editor-title{grid-column:1;grid-row:1;padding-top:4px}
+ html body .invoice-editor-actions{grid-column:1;grid-row:2;width:100%;max-width:none;justify-content:flex-end}
+ html body .invoice-editor-actions>.actions{width:100%;justify-content:flex-end}
+ html body .invoice-editor-banner .form-anchors{grid-column:1;grid-row:3}
+ html body .invoice-editor-banner~.bd-compose-layout .bd-v2-section{scroll-margin-top:166px}
+}
+
+/* V90 keep the terms heading close to its input; both languages use the same geometry. */
+html body .bd-compose-form #terms>.invoice-terms-heading{gap:10px!important;margin-bottom:12px!important}
+html body .bd-compose-form #terms>.invoice-terms-heading>label{flex:0 0 68px!important;width:68px!important;max-width:68px!important}
+html body .bd-compose-form #terms>.invoice-terms-heading>.el-input{flex:1 1 0;min-width:0}
+html body .bd-compose-form #terms>.bd-rich-editor{width:100%;box-sizing:border-box}
+html body .bd-compose-form .field .el-input.is-disabled .el-input__inner,html body .bd-compose-form .field .el-textarea.is-disabled .el-textarea__inner{color:#65758a!important;-webkit-text-fill-color:#65758a!important}
+@media(max-width:760px){html body .bd-compose-form #terms>.invoice-terms-heading>label{flex-basis:68px!important;width:68px!important;max-width:68px!important}}
+
+/* V91: compact editor navigation and shared receipt records. */
+html body .invoice-editor-banner{display:flex!important;align-items:center;justify-content:space-between;gap:12px;padding:0 14px!important;min-height:48px!important}
+html body .invoice-editor-banner .form-anchors{display:flex!important;justify-content:flex-start!important;flex:1;min-width:0;border:0!important;padding:0!important;gap:4px!important;background:none!important}
+html body .invoice-editor-banner .form-anchors a{border-radius:6px;min-height:36px!important;padding:8px 14px!important}
+html body .invoice-editor-banner .form-anchors a:hover{background:#edf5ff;color:#2586ee}
+html body .invoice-editor-actions{flex:none;max-width:none!important}
+.receipt-mode91{display:flex;align-items:center;gap:18px;margin:18px 0;padding-bottom:14px;border-bottom:1px solid #e7edf5}
+.receipt-link-entry91{margin-bottom:20px}.receipt-table-scroll91{width:100%;overflow-x:auto}.receipt-table-scroll91 .el-table{min-width:720px}
+@media(max-width:600px){html body .invoice-editor-banner{flex-wrap:wrap!important;padding:6px 10px!important;gap:4px!important}html body .invoice-editor-banner .form-anchors{flex-basis:100%;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;order:2}html body .invoice-editor-banner .form-anchors a{min-height:44px!important;padding:6px 2px!important}html body .invoice-editor-actions{margin-left:auto;order:1}.receipt-mode91{align-items:flex-start;flex-direction:column;gap:10px}.receipt-mode91 .el-radio{margin-right:14px;min-height:36px;line-height:36px}.v50-receipts .el-dialog__body{padding:14px!important}.v50-receipts .grid{grid-template-columns:minmax(0,1fr)!important}}
+
+.mobile-filter-toggle93{width:100%;min-height:44px;border:1px solid #dce6f2;background:#fff;border-radius:7px;text-align:left;padding:10px 12px;color:#287ed7;font:inherit;margin:0 0 8px;cursor:pointer}.mobile-filter-panel93{margin-bottom:12px}
+
+html body :is(.admin,.bd) .revision-module-nav.mobile-module-hidden93{display:none!important;margin:0!important;padding:0!important;min-height:0!important;height:0!important}
+
+.mobile-filter-search95{display:flex;gap:8px}.mobile-filter-search95>.actions{display:flex;gap:8px;width:100%}.mobile-filter-search95 .el-button{flex:1}.mobile-invoice-details95{margin:8px 0;border-top:1px solid #edf1f5;padding-top:8px}.mobile-invoice-details95 summary{color:#718198;font-size:13px;min-height:36px;line-height:36px;cursor:pointer}@media(max-width:760px){.bd-mobile-invoice{padding:12px!important}.bd-mobile-invoice dl{margin:8px 0!important;row-gap:6px!important}.bd-mobile-row-actions{gap:8px!important;flex-wrap:wrap!important}}
+
+.v50-picker-row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}.v50-payment-customer96{display:flex;flex-direction:column;gap:4px;flex:1;min-width:150px;overflow-wrap:anywhere}.v50-payment-customer96 strong{font-size:13px;font-weight:500}.v50-payment-customer96 span{font-size:13px;color:#748297}@media(max-width:600px){.v50-picker-row .v50-payment-customer96{flex-basis:100%;padding-left:24px}}
+
+.receipt-overdue-flag{margin-left:6px;color:#d4535e!important;background:#fff1f2!important;border-color:#ffd0d6!important}
