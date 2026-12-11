@@ -1,0 +1,40 @@
+/* Page-level visual reference confirmed 2026-12-10.
+   Apply within an operations page; keep the kit runtime and API unchanged. */
+.dscp-admin-visual {
+  --admin-font-family: Inter, "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+  --admin-font-size: 13px;
+  --admin-text: #24374c;
+  --admin-text-secondary: #8090a5;
+  --admin-text-heading: #52647c;
+  --admin-primary: #409eff;
+  --admin-active-text: #227de5;
+  --admin-page-bg: #f5f7fb;
+  --admin-content-bg: #ffffff;
+  --admin-border: #e6ebf2;
+  --admin-table-header-bg: #f5f7fa;
+  --admin-sidebar-bg: #243348;
+  --admin-sidebar-width: 150px;
+  --admin-sidebar-corner: 50px;
+  --admin-content-padding: 16px 20px 30px;
+  --admin-control-height: 28px;
+  --admin-control-radius: 4px;
+  --admin-field-gap: 14px;
+  --admin-field-row-gap: 7px;
+  --admin-label-gap: 8px;
+  --admin-action-gap: 8px;
+  --admin-module-bg: #f3f6fa;
+  --admin-module-border: #e7ecf3;
+  --admin-module-height: 46px;
+  --admin-module-radius: 10px;
+  --admin-module-item-height: 34px;
+  --admin-module-item-radius: 7px;
+  --admin-tab-height: 42px;
+  --admin-tab-indicator-width: 24px;
+  --admin-tab-indicator-height: 3px;
+  --admin-dialog-radius: 8px;
+  --admin-dialog-shadow: 0 16px 56px rgba(33, 51, 79, 0.15);
+  --admin-dialog-header-padding: 18px 22px 16px;
+  --admin-dialog-body-padding: 20px 22px;
+  --admin-dialog-footer-padding: 14px 22px;
+  --admin-pagination-margin-top: 18px;
+}
