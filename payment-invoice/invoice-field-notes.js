@@ -48,7 +48,7 @@ field('source-currency','Source currency','来源币种','记录原始金额币�
 field('rate','Rate · 1 source unit = invoice units','汇率 · 1来源币种 = 发票币种','明确方向为1来源币种对应多少发票币种。同币种为1；跨币种保存谷歌来源及报价时间，不得用未说明的模拟汇率冒充实时汇率。','Direction is invoice units per one source unit. Same currency is 1; cross-currency conversions retain Google source and quote time.');
 field('rate-source','Rate source','汇率来源','记录本票实际使用的报价来源；谷歌转换填写Google Finance并保留来源链接。','Records the source actually used; Google conversions retain Google Finance and the source link.');
 field('rate-time','Rate effective time','汇率生效时间','保存报价来源时间，另记录抓取时间和正式保存快照时间。Google显示报价不代表零延迟成交价。','Saves provider quote time separately from retrieval and invoice snapshot times. A displayed quote is not a zero-delay executable rate.');
-field('terms-title','Terms heading','条款标题','本票条款区标题，可修改；不改写公司默认标题。','Invoice terms heading; changes affect this invoice only.');
+field('terms-title','Terms heading','条款标题','默认Payment details，可自定义标题；PDF不再显示Thank you图形，正文仍取本票内容，不改写公司默认正文。','Invoice terms heading; changes affect this invoice only.');
 field('terms','Terms & Conditions','条款与条件','支持加粗、列表、缩进；发票中的修改仅本票使用，公司设置中的修改影响以后新建发票。正式票保留快照。','Rich terms support bold, lists and indentation. Invoice edits are local; company edits apply to future invoices. Issued snapshots are retained.');
 field('notes','Notes','备注','选填，随本条记录保存；发票备注会展示在PDF中。','Optional notes saved with this record. Invoice notes are printed in the PDF.');
 field('company-name','Company name','公司名称','必填，公司资料中名称唯一。新增和草稿发票的开票公司名称由所选公司带入，禁用只读；正式发票沿用原快照。','Required. Company-setting names are unique; invoice overrides affect only the current invoice.');
